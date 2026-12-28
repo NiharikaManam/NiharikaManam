@@ -1,18 +1,38 @@
 <div align="center">
 
-![Niharika Manam — Project Consultant and Technical Lead](./profile-banner.svg)
+![Niharika Manam — Long-Horizon AI Evaluation and OWE Benchmark Leadership](./profile-banner.svg)
 
 [![Project Consultant](https://img.shields.io/badge/Project_Consultant-1B2346?style=for-the-badge)](#experience)
-[![AI Evaluation](https://img.shields.io/badge/AI_Evaluation-5243AD?style=for-the-badge)](#evaluation-portfolio)
-[![Engineering Leadership](https://img.shields.io/badge/Engineering_Leadership-087F79?style=for-the-badge)](#leadership-and-delivery)
+[![Long Horizon AI Evaluation](https://img.shields.io/badge/Long--Horizon_AI_Evaluation-5243AD?style=for-the-badge)](#long-horizon-evaluation-and-owe-bench-leadership)
+[![OWE Bench Lead](https://img.shields.io/badge/OWE_Bench_Leadership-087F79?style=for-the-badge)](#long-horizon-evaluation-and-owe-bench-leadership)
 
 [Experience](#experience) &nbsp; • &nbsp; [Evaluation portfolio](#evaluation-portfolio) &nbsp; • &nbsp; [Quality philosophy](#how-i-evaluate-quality) &nbsp; • &nbsp; [Technical stack](#technical-stack) &nbsp; • &nbsp; [Public work](#public-work)
 
 </div>
 
-## Engineering AI evaluations end to end
+## Mercor · 2026 recognition
 
-I'm **Niharika Manam**, a Project Consultant, software engineer and technical leader working across **AI engineering, evaluation infrastructure, software systems and technical program delivery**. I take ownership of complex engineering problems across domains—from designing and validating tasks to investigating failures, coordinating specialist work and getting benchmarks ready for delivery. I work directly at the technical level, not just in project coordination.
+<div align="center">
+
+![Mercor Elite](https://img.shields.io/badge/Mercor-Elite_2026-AC8B42?style=for-the-badge)
+![Top 1%](https://img.shields.io/badge/Software_Engineering-Top_1%25-5243AD?style=for-the-badge)
+![Top 1% India](https://img.shields.io/badge/India-Top_1%25-087F79?style=for-the-badge)
+
+</div>
+
+<table>
+<tr>
+<td width="33%" align="center"><h2>1,000+</h2><b>AI training hours</b><br><sub>Mercor 2026 year in review</sub></td>
+<td width="33%" align="center"><h2>50+</h2><b>Professional contract records</b><br><sub>Across multiple technical roles</sub></td>
+<td width="33%" align="center"><h2>OWE</h2><b>Benchmark family leadership</b><br><sub>Long-horizon, multi-domain evaluation</sub></td>
+</tr>
+</table>
+
+<sub>Mercor's 2026 review recognizes Elite status, top 1% of paid Software Engineering experts and top 1% in India for Jan–Nov 2026. Contract records exclude work trials and cancelled entries and are not a count of unique projects.</sub>
+
+## Long-horizon AI evaluation, from design to delivery
+
+I'm **Niharika Manam**, a Project Consultant, software engineer and technical leader specializing in **long-horizon AI evaluation, agentic software engineering, benchmark infrastructure and technical program delivery**. I lead the **OpenWorldEngineer (OWE) benchmark family**, spanning its engineering workstreams and evaluation lifecycle. I take ownership of complex engineering problems across domains—from designing and validating tasks to investigating failures, coordinating specialist work and getting benchmarks ready for delivery. I work directly at the technical level, not just in project coordination.
 
 I have worked across the evaluation lifecycle, from authoring and technical review to super-review, team leadership, engineering project management, and project consulting. I care about building systems that measure **actual engineering capability**, not shortcuts or superficial success.
 
@@ -62,15 +82,32 @@ I have worked across the evaluation lifecycle, from authoring and technical revi
 > [!NOTE]
 > **Most professional work is not public.** My evaluation, review, and project leadership work spans private repositories and client-controlled environments. My public GitHub contribution graph represents only the visible portion of that work. I share the engineering methodologies and public examples here without disclosing proprietary tasks, data or results.
 
+## Long-horizon evaluation and OWE Bench leadership
+
+Long-horizon evaluation is my core specialization: measuring whether advanced AI systems can solve complex, multi-step engineering problems with sustained reasoning, practical implementation, and verifiable outcomes.
+
+As a lead across the OWE benchmark family, I take ownership at both the technical and program levels, coordinating domain experts and technical leads while directly engaging with difficult evaluation issues.
+
+| Scope | What I own or oversee |
+| :--- | :--- |
+| **Benchmark design** | Realistic, open-ended engineering problems with clear deliverables, constraints and objective success criteria |
+| **Evaluation architecture** | Reproducible environments, reference solutions, grading rules, verifier correctness and task package integrity |
+| **Long-horizon model testing** | Repeated evaluation runs, meaningful difficulty, trajectory analysis, failure attribution and calibration |
+| **Cross-domain engineering** | ML and ML research, GPU workloads, scientific computing, general SWE, data engineering, CAD/physical engineering and chip design |
+| **Quality and research feedback** | Technical review and audit escalation, benchmark defect resolution, reference validation, and regrading after fixes |
+| **Program ownership** | Expert and reviewer coordination, task prioritization, production and review operations, benchmark acceptance and delivery |
+
+My approach is to make engineering judgment, model evaluation and delivery quality reinforce each other, from the earliest task proposal through the final validated benchmark.
+
 ## Experience
 
 ### Project Consultant · Mercor
 
-**AI engineering · Benchmark development · Technical program leadership**
+**Long-horizon AI evaluation · OWE benchmark family leadership · Technical program strategy**
 
 I help translate research and engineering objectives into workable production plans, maintaining a consistent quality bar across highly technical workstreams.
 
-- Lead technical delivery across multiple projects and specialist teams, coordinating experts, team leads, reviewers and auditors.
+- Lead the OWE benchmark family and technical delivery across multiple projects and specialist teams, coordinating experts, team leads, reviewers and auditors.
 - Establish and clarify task requirements, acceptance criteria, review expectations and quality gates.
 - Triage complex findings and oversee remediation across task specifications, grading logic, reference solutions and evaluation environments.
 - Plan delivery priorities, staffing, capacity, and review throughput while protecting benchmark quality.
@@ -212,6 +249,7 @@ A challenging benchmark is only valuable if its outcomes are trustworthy.
 
 **AI evaluation & technical workflows**
 
+![Long Horizon](https://img.shields.io/badge/Long--Horizon_Evaluation-5243AD?style=flat-square)
 ![Agentic Coding](https://img.shields.io/badge/Agentic_Coding-5243AD?style=flat-square)
 ![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-5243AD?style=flat-square)
 ![SWE Benchmarks](https://img.shields.io/badge/SWE_Benchmarks-5243AD?style=flat-square)
