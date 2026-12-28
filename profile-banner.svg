@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">Niharika Manam — AI evaluation, engineering and technical leadership</title>
+<desc id="desc">An indigo and teal architectural graphic illustrating the design, evaluation and delivery lifecycle.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1024"/><stop offset=".55" stop-color="#171C3B"/><stop offset="1" stop-color="#122D3B"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#B5A4FF"/><stop offset="1" stop-color="#54E6CC"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#9FB1D8" stroke-opacity=".08" fill="none"/></pattern>
+  <radialGradient id="halo"><stop stop-color="#6D5BDB" stop-opacity=".32"/><stop offset="1" stop-color="#6D5BDB" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect width="1280" height="420" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1280" height="420" fill="url(#bg)"/>
+<rect width="1280" height="420" fill="url(#grid)"/>
+<circle cx="1080" cy="70" r="350" fill="url(#halo)"/>
+<path d="M0 393H1280" stroke="url(#accent)" stroke-width="3"/>
+<path d="M48 56H86" stroke="#54E6CC" stroke-width="4" stroke-linecap="round"/>
+<text x="100" y="62" font-family="ui-monospace,monospace" font-size="16" fill="#D3DDF7" letter-spacing="4">ENGINEERING / AI SYSTEMS</text>
+<text x="46" y="157" fill="#F7F7FC" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="700" letter-spacing="-2">Niharika Manam</text>
+<text x="50" y="206" fill="#B5A4FF" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="600">Project Consultant &amp; Technical Lead</text>
+<text x="50" y="262" fill="#B6C3DA" font-family="Arial,Helvetica,sans-serif" font-size="22">Engineering rigorous AI evaluations.</text>
+<text x="50" y="294" fill="#B6C3DA" font-family="Arial,Helvetica,sans-serif" font-size="22">Leading teams from first spec to final delivery.</text>
+<g font-family="ui-monospace,monospace" font-weight="600" font-size="14">
+  <rect x="50" y="331" width="172" height="35" rx="7" fill="#A89BFF" fill-opacity=".12" stroke="#A89BFF" stroke-opacity=".45"/><text x="64" y="353" fill="#D6CEFF">SWE BENCHMARKS</text>
+  <rect x="234" y="331" width="175" height="35" rx="7" fill="#54E6CC" fill-opacity=".09" stroke="#54E6CC" stroke-opacity=".4"/><text x="248" y="353" fill="#89F2DF">AGENTIC SYSTEMS</text>
+  <rect x="421" y="331" width="202" height="35" rx="7" fill="#8EA9DF" fill-opacity=".1" stroke="#8EA9DF" stroke-opacity=".4"/><text x="435" y="353" fill="#D3DDF7">QUALITY AT SCALE</text>
+</g>
+<g transform="translate(825 43)">
+  <rect x="0" y="0" width="397" height="324" rx="18" fill="#091526" fill-opacity=".6" stroke="#8EA9DF" stroke-opacity=".3"/>
+  <text x="25" y="35" font-family="ui-monospace,monospace" font-size="13" letter-spacing="2" fill="#80DDCC">EVALUATION LIFECYCLE</text>
+  <path d="M52 84V264" stroke="#5C728F" stroke-width="2" stroke-dasharray="5 6"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <circle cx="52" cy="86" r="15" fill="#282650" stroke="#B5A4FF" stroke-width="2"/><text x="52" y="91" text-anchor="middle" fill="#E9E4FF" font-size="13">1</text>
+    <rect x="83" y="64" width="286" height="46" rx="8" fill="#222748" stroke="#9B8CF6" stroke-opacity=".6"/><text x="102" y="92" font-size="17" fill="#F3F1FF">Design &amp; author</text>
+    <circle cx="52" cy="147" r="15" fill="#282650" stroke="#B5A4FF" stroke-width="2"/><text x="52" y="152" text-anchor="middle" fill="#E9E4FF" font-size="13">2</text>
+    <rect x="83" y="125" width="286" height="46" rx="8" fill="#222748" stroke="#9B8CF6" stroke-opacity=".6"/><text x="102" y="153" font-size="17" fill="#F3F1FF">Validate &amp; calibrate</text>
+    <circle cx="52" cy="208" r="15" fill="#173D40" stroke="#54E6CC" stroke-width="2"/><text x="52" y="213" text-anchor="middle" fill="#B6FFF0" font-size="13">3</text>
+    <rect x="83" y="186" width="286" height="46" rx="8" fill="#14373E" stroke="#54E6CC" stroke-opacity=".55"/><text x="102" y="214" font-size="17" fill="#B6FFF0">Review &amp; audit</text>
+    <circle cx="52" cy="269" r="15" fill="#173D40" stroke="#54E6CC" stroke-width="2"/><text x="52" y="274" text-anchor="middle" fill="#B6FFF0" font-size="13">4</text>
+    <rect x="83" y="247" width="286" height="46" rx="8" fill="#14373E" stroke="#54E6CC" stroke-opacity=".55"/><text x="102" y="275" font-size="17" fill="#B6FFF0">Lead &amp; deliver</text>
+  </g>
+</g>
+</g></svg>
