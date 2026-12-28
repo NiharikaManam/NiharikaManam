@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td width="33%" align="center"><h2>1,000+</h2><b>AI training hours</b><br><sub>Mercor 2026 year in review</sub></td>
+<td width="33%" align="center"><h2>3,000+</h2><b>AI work hours</b><br><sub>Across professional and independent work</sub></td>
 <td width="33%" align="center"><h2>25+</h2><b>Private client engagements</b><br><sub>Independent freelance work</sub></td>
 <td width="33%" align="center"><h2>OWE</h2><b>Benchmark family leadership</b><br><sub>Long-horizon, multi-domain evaluation</sub></td>
 </tr>
