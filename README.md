@@ -1,7 +1,8 @@
 <div align="center">
 
-![Niharika Manam — Long-Horizon AI Evaluation and OWE Benchmark Leadership](./profile-banner.svg)
+![Niharika Manam — AI Founder, Long-Horizon AI Evaluation and OWE Benchmark Leadership](./profile-banner.svg)
 
+[![Founder of MANAM](https://img.shields.io/badge/Founder-MANAM-AC8B42?style=for-the-badge)](#founder--manam)
 [![Project Consultant](https://img.shields.io/badge/Project_Consultant-1B2346?style=for-the-badge)](#experience)
 [![Long Horizon AI Evaluation](https://img.shields.io/badge/Long--Horizon_AI_Evaluation-5243AD?style=for-the-badge)](#long-horizon-evaluation-and-owe-bench-leadership)
 [![OWE Bench Lead](https://img.shields.io/badge/OWE_Bench_Leadership-087F79?style=for-the-badge)](#long-horizon-evaluation-and-owe-bench-leadership)
@@ -10,7 +11,7 @@
 
 </div>
 
-## Mercor · 2026 recognition
+## Professional impact
 
 <div align="center">
 
@@ -23,16 +24,16 @@
 <table>
 <tr>
 <td width="33%" align="center"><h2>1,000+</h2><b>AI training hours</b><br><sub>Mercor 2026 year in review</sub></td>
-<td width="33%" align="center"><h2>50+</h2><b>Professional contract records</b><br><sub>Across multiple technical roles</sub></td>
+<td width="33%" align="center"><h2>25+</h2><b>Private client engagements</b><br><sub>Independent freelance work</sub></td>
 <td width="33%" align="center"><h2>OWE</h2><b>Benchmark family leadership</b><br><sub>Long-horizon, multi-domain evaluation</sub></td>
 </tr>
 </table>
 
-<sub>Mercor's 2026 review recognizes Elite status, top 1% of paid Software Engineering experts and top 1% in India for Jan–Nov 2026. Contract records exclude work trials and cancelled entries and are not a count of unique projects.</sub>
+<sub>Mercor's 2026 review recognizes Elite status, top 1% of paid Software Engineering experts and top 1% in India for Jan–Nov 2026.</sub>
 
 ## Long-horizon AI evaluation, from design to delivery
 
-I'm **Niharika Manam**, a Project Consultant, software engineer and technical leader specializing in **long-horizon AI evaluation, agentic software engineering, benchmark infrastructure and technical program delivery**. I lead the **OpenWorldEngineer (OWE) benchmark family**, spanning its engineering workstreams and evaluation lifecycle. I take ownership of complex engineering problems across domains—from designing and validating tasks to investigating failures, coordinating specialist work and getting benchmarks ready for delivery. I work directly at the technical level, not just in project coordination.
+I'm **Niharika Manam**, the founder of **MANAM**, an AI-focused company, and a Project Consultant, software engineer and technical leader specializing in **long-horizon AI evaluation, agentic software engineering, benchmark infrastructure and technical program delivery**. I lead the **OpenWorldEngineer (OWE) benchmark family**, spanning its engineering workstreams and evaluation lifecycle. I take ownership of complex engineering problems across domains—from designing and validating tasks to investigating failures, coordinating specialist work and getting benchmarks ready for delivery. I work directly at the technical level, not just in project coordination.
 
 I have worked across the evaluation lifecycle, from authoring and technical review to super-review, team leadership, engineering project management, and project consulting. I care about building systems that measure **actual engineering capability**, not shortcuts or superficial success.
 
@@ -80,7 +81,7 @@ I have worked across the evaluation lifecycle, from authoring and technical revi
 </table>
 
 > [!NOTE]
-> **Most professional work is not public.** My evaluation, review, and project leadership work spans private repositories and client-controlled environments. My public GitHub contribution graph represents only the visible portion of that work. I share the engineering methodologies and public examples here without disclosing proprietary tasks, data or results.
+> **Most professional work is not public.** My work through MANAM, independent freelancing, AI evaluation and technical leadership spans private repositories and client-controlled environments. My public GitHub contribution graph represents only the visible portion of that work. I share the engineering methodologies and public examples here without disclosing proprietary tasks, data or results.
 
 ## Long-horizon evaluation and OWE Bench leadership
 
@@ -100,6 +101,13 @@ As a lead across the OWE benchmark family, I take ownership at both the technica
 My approach is to make engineering judgment, model evaluation and delivery quality reinforce each other, from the earliest task proposal through the final validated benchmark.
 
 ## Experience
+
+### Founder · MANAM
+
+**AI entrepreneurship · Independent client work · Technical delivery**
+
+I founded MANAM, an AI-focused company. Alongside my benchmark leadership and consulting work, I have undertaken 25+ independent client engagements. Client identities and proprietary deliverables are kept confidential in accordance with NDAs.
+
 
 ### Project Consultant · Mercor
 
